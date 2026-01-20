@@ -1,0 +1,790 @@
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang=""> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang=""> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang=""> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="es-BO">
+<!--<![endif]-->
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Capital Flow SC - Compra/Venta de dólares en Santa Cruz</title>
+	<meta name="description" content="Servicio confiable de compra y venta de dólares físicos en Santa Cruz. Tipo de cambio competitivo, transacciones seguras y atención personalizada.">
+	<meta name="keywords" content="compra dólares, venta dólares, cambio dólares, Santa Cruz, Bolivia, dólar efectivo, tipo de cambio" />
+	<meta name="author" content="Capital Flow SC" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<!-- Favicon - Puedes crear uno más adelante -->
+	<link rel="shortcut icon" href="img/favicon.ico">
+	
+	<!-- CSS -->
+	<link rel="stylesheet" href="css/bootstrap.min.css" />
+	<link rel="stylesheet" href="css/normalize.min.css">
+	<link rel="stylesheet" href="css/animate.min.css">
+	<link rel="stylesheet" href="css/flickity.min.css">
+	<link rel="stylesheet" href="css/styles.css">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+	<!-- Fuente de WhatsApp para el botón flotante -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+	
+	<style>
+
+		/* ==== BOTON HERO SEMI TRANSPARENTE ==== */
+		.hero .btn.primary {
+			background: rgba(255, 255, 255, 0.05);
+			/*border: 2px solid rgba(255, 255, 255, 0.65);*/
+			color: #ffffff;
+			border-radius: 30px; /* elimina aspecto cuadrado */
+			backdrop-filter: blur(6px);
+			-webkit-backdrop-filter: blur(6px);
+			box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+			transition: all 0.3s ease;
+		}
+
+		.hero .btn.primary:hover {
+			background: rgba(255, 255, 255, 0.18);
+			border-color: #ffffff;
+			transform: translateY(-2px);
+		}
+
+
+		header.hero {
+			position: relative;
+			display: table;
+			width: 100%;
+			height: calc(100vh - 8.2em);
+			max-height: 760px;
+			padding: 0px;
+		}
+
+		/* ==== MEJORAR VISIBILIDAD TITULO HERO ==== */
+		.hero h1 {
+			color: #ffffff;
+			font-weight: 700;
+			letter-spacing: 1px;
+			text-transform: uppercase;
+			text-shadow: 
+				0 2px 6px rgba(0,0,0,0.45),
+				0 0 20px rgba(0,0,0,0.25);
+		}
+
+		/* ==== CAMBIOS SOLICITADOS ==== */
+		
+		/* 1. Agrandar las letras en un 20% */
+		body {
+			font-size: 120% !important;
+		}
+		
+		/* 2. Espaciado entre líneas de párrafos */
+		p {
+			line-height: 1.8 !important;
+			margin-bottom: 1.2em !important;
+		}
+		
+		.lead {
+			line-height: 1.8 !important;
+		}
+		
+		/* 3. Ajustar el tamaño de los títulos proporcionalmente */
+		h1 { font-size: calc(2.5em * 1.9); }
+		h2 { font-size: calc(2em * 1.2); }
+		h3 { font-size: calc(1.75em * 1.2); }
+		h4 { font-size: calc(1.5em * 1.2); }
+		h5 { font-size: calc(1.25em * 1.2); }
+		h6 { font-size: calc(1em * 1.2); }
+		
+		/* 4. Espaciado en sección Recursos/Blog */
+		#recursos .article-post {
+			margin-bottom: 40px;
+		}
+		
+		#recursos .article-image {
+			margin-bottom: 25px !important; /* Espacio entre imagen y título */
+			border-radius: 8px;
+			overflow: hidden;
+		}
+		
+		#recursos .article-post figcaption {
+			padding: 0 10px;
+		}
+		
+		#recursos .article-post h5 {
+			margin-top: 0;
+			margin-bottom: 15px !important;
+			font-size: calc(1.3em * 1.2);
+			line-height: 1.4;
+		}
+		
+		/* 5. Eliminar efecto de opacidad/sombreado en Recursos/Blog */
+		#recursos .article-image.has-overlay {
+			background-size: cover;
+			background-position: center;
+			transition: transform 0.3s ease;
+		}
+		
+		#recursos .article-image.has-overlay:hover {
+			transform: scale(1.03);
+		}
+		
+		/* Eliminar cualquier overlay que cause opacidad */
+		#recursos .has-overlay::before {
+			display: none !important;
+		}
+		
+		/* Mejorar contraste de texto en Recursos */
+		#recursos .article-post figcaption p {
+			color: #555;
+			font-size: 0.95em;
+		}
+		
+		/* ==== ESTILOS EXISTENTES ==== */
+		
+		/* Botón flotante de WhatsApp */
+		.whatsapp-float {
+			position: fixed;
+			width: 60px;
+			height: 60px;
+			bottom: 40px;
+			right: 40px;
+			background-color: #25d366;
+			color: #FFF;
+			border-radius: 50px;
+			text-align: center;
+			font-size: 30px;
+			box-shadow: 2px 2px 3px #999;
+			z-index: 1000;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			text-decoration: none;
+			transition: all 0.3s ease;
+		}
+		.whatsapp-float:hover {
+			background-color: #128C7E;
+			color: white;
+			transform: scale(1.1);
+		}
+		.whatsapp-text {
+			position: fixed;
+			right: 40px;
+			bottom: 105px;
+			background: #25d366;
+			color: white;
+			padding: 8px 15px;
+			border-radius: 20px;
+			font-size: 14px;
+			box-shadow: 2px 2px 3px #999;
+			z-index: 999;
+			white-space: nowrap;
+		}
+		
+		/* Estilos para iconos de ventajas */
+		.advantage-icon {
+			font-size: 50px;
+			margin-bottom: 20px;
+			color: #2c3e50;
+		}
+		.service-card {
+			border: 1px solid #e0e0e0;
+			border-radius: 10px;
+			padding: 30px;
+			margin-bottom: 30px;
+			height: 100%;
+			transition: transform 0.3s ease;
+		}
+		.service-card:hover {
+			transform: translateY(-5px);
+			box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+		}
+		.testimonial-card {
+			background: #f9f9f9;
+			border-left: 4px solid #3498db;
+			padding: 25px;
+			margin-bottom: 30px;
+			border-radius: 0 10px 10px 0;
+		}
+		.contact-info {
+			background: #f8f9fa;
+			padding: 30px;
+			border-radius: 10px;
+			margin-top: 20px;
+		}
+		.header-nav-wrapper .logo {
+			display: inline-block;
+			width: 220px;
+			padding: 0px 0;
+			text-align: center;
+			border-bottom: solid 0px #7AE2DE;
+			background-color: #fff
+		}
+		.header-nav-wrapper .logo2 {
+			display: inline-block;
+			width: 100px;
+			padding: 0px 0;
+			text-align: left;
+			border-bottom: solid 0px #7AE2DE;
+			background-color: #fff
+		}
+
+		
+		/* Ajustes adicionales para mejor espaciado */
+/*
+		ul, ol {
+			line-height: 1.7;
+			margin-bottom: 1.2em;
+		}
+*/
+
+		li {
+			margin-bottom: 0.5em;
+		}
+		
+		.hero-intro-text p {
+			font-size: 1.1em;
+			line-height: 1.8;
+		}
+		
+		/* Ajustar botones para el nuevo tamaño de fuente */
+		.btn {
+			font-size: 1.1em;
+			padding: 12px 30px;
+		}
+		
+		.secondary-nav-wrapper {
+			display: inline-block;
+			padding: 0px 30px;
+			background-color: transparent;
+		}
+
+		.header-nav-wrapper nav {
+			display: inline-block;
+			margin-right: 10px;
+			padding: 25px 10px;
+		}
+
+		/* 3. Botón "Cotizar Ahora" - igualar altura con logo */
+		.btn-cotizar, .secondary-nav-wrapper .cotizar a {
+			/*font-size: 120% !important;*/
+			padding: 20px 25px !important;
+			height: 100% !important;
+			display: inline-block;
+			align-items: center !important;
+			justify-content: center !important;
+			background-color: #fff !important;
+			color: #414A52 !important;
+			font-weight: 700 !important;
+			border-radius: 0 !important;
+			text-transform: uppercase;
+			transition: all 0.3s ease;
+		}
+		
+		.btn-cotizar:hover, .secondary-nav-wrapper .cotizar a:hover {
+			background-color: #7AE2DE !important;
+			transform: translateY(-2px);
+			color: #fff !important;
+		}
+		
+		.secondary-nav-wrapper {
+			height: 100% !important;
+			display: inline-block;
+			align-items: center;
+		}
+		
+		.secondary-nav {
+			height: 100% !important;
+			margin: 0 !important;
+			padding: 0 !important;
+		}
+		
+		.secondary-nav li.cotizar {
+			height: 100% !important;
+			margin: 0 !important;
+			padding: 0 !important;
+		}
+
+
+
+	</style>
+</head>
+
+<body>
+	<!--[if lt IE 8]>
+	<p class="browserupgrade">Estás usando un navegador <strong>desactualizado</strong>. Por favor <a href="http://browsehappy.com/">actualiza tu navegador</a> para mejorar tu experiencia.</p>
+	<![endif]-->
+	
+	<!-- Botón flotante de WhatsApp -->
+	<a href="https://wa.me/59163009300?text=Hola%20Capital%20Flow%20SC,%20me%20interesa%20cotizar%20un%20tipo%20de%20cambio" 
+	   class="whatsapp-float" 
+	   target="_blank">
+		<i class="fab fa-whatsapp"></i>
+	</a>
+	<div class="whatsapp-text">¡Cotiza ahora!</div>
+	
+	<div class="container-fluid">
+		<div class="row">
+			<div class="header-nav-wrapper">
+				<div class="logo">
+					<a href="/index.html" style="padding: 0;"><img src="img/logo-billete.png" alt="Capital Flow SC" style="height: 90px;"></a>
+				</div>
+				<div class="logo2">
+					<a href="/index.html" style="padding: 0;"><img src="img/logo-capital-flow.png" alt="Capital Flow SC" style="height: 90px;"></a>
+				</div>
+				<div class="primary-nav-wrapper">
+					<nav>
+						<ul class="primary-nav">
+							<li><a href="#servicios">Servicios</a></li>
+							<li><a href="#ventajas">Ventajas</a></li>
+							<li><a href="#testimonios">Testimonios</a></li>
+							<li><a href="#recursos">Recursos</a></li>
+							<li><a href="#contacto">Contacto</a></li>
+						</ul>
+					</nav>
+					<div class="secondary-nav-wrapper">
+						<ul class="secondary-nav">
+							<li class="cotizar"><a href="#contacto" class="btn-cotizar">Cotizar Ahora</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="navicon">
+					<a class="nav-toggle" href="#"><span></span></a>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<header class="hero">
+		<div class="carousel js-flickity">
+
+			<!-- Slide 1 -->
+			<div class="carousel-cell" style="background-image: url(img/hero-santa-cruz.jpg); background-position: center;">
+				<div class="hero-bg">
+					<div class="container">
+						<div class="row">
+							<div class="col-md-12 text-center">
+								<h1 class="wp1">Capital Flow SC</h1>
+								<h2 class="wp1" style="margin: 20px 0 30px; font-weight: 300; font-size: 28px;">
+									"Compra/Venta de dólares con seguridad, precio justo y transparencia en Santa Cruz."
+								</h2>
+								<a href="#contacto" class="btn primary wp2">Cotizar Tipo de Cambio</a>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-8 col-md-offset-2 hero-intro-text wp3">
+								<p>Tu puente de confianza entre divisas. Conectamos proveedores y compradores de dólares físicos con necesidades específicas, ofreciendo el mejor tipo de cambio del mercado.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<!-- Slide 2 -->
+			<div class="carousel-cell" style="background-image: url(img/hero-dolares.jpg);">
+				<div class="hero-bg">
+					<div class="container">
+						<div class="row">
+							<div class="col-md-12 text-center">
+								<h1 class="wp1">Tipo de Cambio Competitivo</h1>
+								<a href="#servicios" class="btn primary wp2">Quien lo necesita?</a>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-8 col-md-offset-2 hero-intro-text wp3">
+								<p>Ofrecemos los mejores precios para compra y venta de dólares físicos, superando a las casas de cambio tradicionales.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<!-- Slide 3 -->
+			<div class="carousel-cell" style="background-image: url(img/hero-seguridad.jpg);">
+				<div class="hero-bg">
+					<div class="container">
+						<div class="row">
+							<div class="col-md-12 text-center">
+								<h1 class="wp1">Transacciones 100% Seguras</h1>
+								<a href="#ventajas" class="btn primary wp2">Conoce Nuestro Método</a>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-8 col-md-offset-2 hero-intro-text wp3">
+								<p>Protocolos de seguridad, verificación de billetes y lugares acordados para tu tranquilidad.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class='mouse-container'>
+			<a href="#servicios">
+				<div class='mouse'>
+					<span class='scroll-down'></span>
+				</div>
+			</a>
+		</div>
+	</header>
+	
+	<!-- SECCIÓN: Servicios -->
+	<section class="collective has-padding" id="servicios">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 text-center">
+					<h4>Nuestros Servicios</h4>
+					<p class="lead" style="margin-bottom: 50px;">Conectamos oferta y demanda de dólares físicos de manera eficiente</p>
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-md-6">
+					<div class="service-card">
+						<div class="text-center">
+							<i class="fa fa-money advantage-icon"></i>
+							<h3>COMPRA DE DÓLARES</h3>
+							<p class="subtitle">¿Recibe dólares en efectivo y necesita bolivianos?</p>
+						</div>
+						<p>Servimos a:</p>
+						<ul>
+							<li><strong>Exportadores</strong> que reciben pagos en efectivo</li>
+							<li><strong>Empresas de turismo</strong> con clientes internacionales</li>
+							<li><strong>Hoteles y hostales</strong> que hospedan extranjeros</li>
+							<li><strong>Freelancers y profesionales</strong> que facturan al exterior</li>
+							<li><strong>Comunidades de residentes extranjeros</strong></li>
+							<li><strong>Transportistas internacionales</strong></li>
+						</ul>
+						<div class="benefit-box" style="background: #e8f5e9; padding: 15px; border-radius: 5px; margin-top: 20px;">
+							<strong>Beneficio para usted:</strong> Tipo de cambio favorable, pago inmediato en bolivianos y total discreción.
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-6">
+					<div class="service-card">
+						<div class="text-center">
+							<i class="fa fa-plane advantage-icon"></i>
+							<h3>VENTA DE DÓLARES</h3>
+							<p class="subtitle">¿Necesita dólares físicos con urgencia y al mejor precio?</p>
+						</div>
+						<p>Para quienes necesitan dólares para:</p>
+						<ul>
+							<li><strong>Viajes internacionales</strong> (turismo, salud, negocios)</li>
+							<li><strong>Importadores informales</strong> (compras en el exterior)</li>
+							<li><strong>Pago de gastos urgentes</strong> en el extranjero</li>
+							<li><strong>Inversión y ahorro</strong> en moneda dura</li>
+							<li><strong>Envío de remesas</strong> al exterior de forma inmediata</li>
+							<li><strong>Estudiantes en el exterior</strong> con emergencias</li>
+						</ul>
+						<div class="benefit-box" style="background: #e3f2fd; padding: 15px; border-radius: 5px; margin-top: 20px;">
+							<strong>Beneficio para usted:</strong> Dólares físicos en perfecto estado, disponibles de inmediato, con mejor tipo de cambio que las alternativas formales.
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- FIN SECCIÓN: Servicios -->
+	
+	<!-- SECCIÓN: Ventajas Competitivas -->
+	<section class="crew has-padding alternate-bg" id="ventajas">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 text-center">
+					<h4>¿Por Qué Elegir Capital Flow SC?</h4>
+					<p class="lead" style="margin-bottom: 50px;">No somos una casa de cambio tradicional. Nuestro modelo es diferente.</p>
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-md-3 col-sm-6 text-center" style="margin-bottom: 30px;">
+					<i class="fa fa-line-chart advantage-icon"></i>
+					<h5>Precios Mejorados</h5>
+					<p>Al conectar oferta y demanda directamente, eliminamos intermediarios y ofrecemos mejores precios para ambas partes.</p>
+				</div>
+				
+				<div class="col-md-3 col-sm-6 text-center" style="margin-bottom: 30px;">
+					<i class="fa fa-bolt advantage-icon"></i>
+					<h5>Servicio Rápido</h5>
+					<p>Atendemos necesidades urgentes que el sistema bancario no cubre con velocidad. Transacciones en horas, no en días.</p>
+				</div>
+				
+				<div class="col-md-3 col-sm-6 text-center" style="margin-bottom: 30px;">
+					<i class="fa fa-shield advantage-icon"></i>
+					<h5>Seguridad Garantizada</h5>
+					<p>Protocolos de seguridad establecidos, verificación de billetes y transacciones en lugares seguros acordados mutuamente.</p>
+				</div>
+				
+				<div class="col-md-3 col-sm-6 text-center" style="margin-bottom: 30px;">
+					<i class="fa fa-user-secret advantage-icon"></i>
+					<h5>Confidencialidad Total</h5>
+					<p>Respetamos la privacidad de su operación. Su información y transacciones se manejan con absoluta discreción.</p>
+				</div>
+			</div>
+			
+			<div class="row" style="margin-top: 50px;">
+				<div class="col-md-12">
+					<div class="alert alert-info" style="border-left: 5px solid #3498db;">
+						<h5><i class="fa fa-info-circle"></i> Nuestro Compromiso</h5>
+						<p>Somos especialistas en transacciones que requieren agilidad, confianza y un trato personalizado. Cada operación es supervisada para garantizar satisfacción total.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- FIN SECCIÓN: Ventajas -->
+	
+	<!-- SECCIÓN: Testimonios -->
+	<section class="latest-articles has-padding" id="testimonios">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 text-center">
+					<h4>Testimonios de Nuestros Clientes</h4>
+					<p class="lead" style="margin-bottom: 40px;">La confianza de nuestros clientes es nuestro mejor respaldo</p>
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-md-4">
+					<div class="testimonial-card">
+						<div class="testimonial-header">
+							<div style="display: inline-block; width: 50px; height: 50px; background: #3498db; color: white; border-radius: 50%; text-align: center; line-height: 50px; font-weight: bold; margin-right: 10px;">JP</div>
+							<div style="display: inline-block; vertical-align: top;">
+								<h5 style="margin: 5px 0 0 0;">Juan P., Empresario</h5>
+								<p style="color: #777; font-size: 14px; margin: 0;">Exportador de castaña</p>
+							</div>
+						</div>
+						<p style="margin-top: 15px;">"Como exportador, a veces recibo pagos en efectivo. Capital Flow SC me da la mejor tasa y me evita las colas del banco. Servicio confiable y profesional."</p>
+					</div>
+				</div>
+				
+				<div class="col-md-4">
+					<div class="testimonial-card">
+						<div class="testimonial-header">
+							<div style="display: inline-block; width: 50px; height: 50px; background: #e74c3c; color: white; border-radius: 50%; text-align: center; line-height: 50px; font-weight: bold; margin-right: 10px;">AR</div>
+							<div style="display: inline-block; vertical-align: top;">
+								<h5 style="margin: 5px 0 0 0;">Ana R., Comerciante</h5>
+								<p style="color: #777; font-size: 14px; margin: 0;">Importadora informal</p>
+							</div>
+						</div>
+						<p style="margin-top: 15px;">"Necesitaba dólares para un viaje de compras a Miami de último momento. Encontré el mejor precio con Capital Flow y en menos de una hora tenía el efectivo. ¡Excelente servicio!"</p>
+					</div>
+				</div>
+				
+				<div class="col-md-4">
+					<div class="testimonial-card">
+						<div class="testimonial-header">
+							<div style="display: inline-block; width: 50px; height: 50px; background: #2ecc71; color: white; border-radius: 50%; text-align: center; line-height: 50px; font-weight: bold; margin-right: 10px;">CG</div>
+							<div style="display: inline-block; vertical-align: top;">
+								<h5 style="margin: 5px 0 0 0;">Carlos G., Hotelero</h5>
+								<p style="color: #777; font-size: 14px; margin: 0;">Dueño de hostal</p>
+							</div>
+						</div>
+						<p style="margin-top: 15px;">"Servicio excepcional. Los recomiendo a mis clientes extranjeros que necesitan cambiar dinero. Siempre atendidos con amabilidad y precios justos. Muy profesionales."</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- FIN SECCIÓN: Testimonios -->
+	
+	<!-- SECCIÓN: Recursos/Blog -->
+	<section class="freebies has-padding alternate-bg" id="recursos">
+		<div class="container freebies-intro">
+			<div class="row">
+				<div class="col-md-12 text-center">
+					<h4>Recursos y Consejos Útiles</h4>
+					<p class="lead" style="margin-bottom: 40px;">Información valiosa sobre el mercado de divisas en Santa Cruz</p>
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-md-4">
+					<article class="article-post">
+						<a href="#">
+							<div class="article-image" style="background-image: url(img/blog-01.jpg); min-height: 220px; background-size: cover; background-position: center; border-radius: 8px; margin-bottom: 25px;">
+							</div>
+							<figure>
+								<figcaption style="padding: 0 10px;">
+									<h5 style="margin-top: 0; margin-bottom: 15px; font-size: calc(1.3em * 1.2); line-height: 1.4;">¿Dónde conseguir el mejor tipo de cambio en Santa Cruz?</h5>
+									<p style="color: #555; font-size: 0.95em; line-height: 1.7;">Guía comparativa entre bancos, casas de cambio y servicios especializados como el nuestro.</p>
+								</figcaption>
+							</figure>
+						</a>
+					</article>
+				</div>
+				
+				<div class="col-md-4">
+					<article class="article-post">
+						<a href="#">
+							<div class="article-image" style="background-image: url(img/blog-02.jpg); min-height: 220px; background-size: cover; background-position: center; border-radius: 8px; margin-bottom: 25px;">
+							</div>
+							<figure>
+								<figcaption style="padding: 0 10px;">
+									<h5 style="margin-top: 0; margin-bottom: 15px; font-size: calc(1.3em * 1.2); line-height: 1.4;">¿Viajas al exterior? Razones para llevar dólares físicos</h5>
+									<p style="color: #555; font-size: 0.95em; line-height: 1.7;">Ventajas de llevar efectivo y cómo obtenerlo de forma segura y al mejor precio.</p>
+								</figcaption>
+							</figure>
+						</a>
+					</article>
+				</div>
+				
+				<div class="col-md-4">
+					<article class="article-post">
+						<a href="#">
+							<div class="article-image" style="background-image: url(img/blog-03.jpg); min-height: 220px; background-size: cover; background-position: center; border-radius: 8px; margin-bottom: 25px;">
+							</div>
+							<figure>
+								<figcaption style="padding: 0 10px;">
+									<h5 style="margin-top: 0; margin-bottom: 15px; font-size: calc(1.3em * 1.2); line-height: 1.4;">Para freelancers: Cómo manejar pagos en dólares efectivos</h5>
+									<p style="color: #555; font-size: 0.95em; line-height: 1.7;">Estrategias inteligentes para convertir tus ingresos en dólares a bolivianos eficientemente.</p>
+								</figcaption>
+							</figure>
+						</a>
+					</article>
+				</div>
+			</div>
+			
+			<div class="row has-top-margin">
+				<div class="col-md-8 col-md-offset-2">
+					<div class="alert alert-warning text-center">
+						<h5><i class="fa fa-exclamation-triangle"></i> Importante: Nuestro servicio es 100% en efectivo</h5>
+						<p>Todas las transacciones son en efectivo y en persona. El tipo de cambio se confirma al momento de la cita y está sujeto a fluctuaciones del mercado. Verificamos la autenticidad de los billetes en el momento de la transacción.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- FIN SECCIÓN: Recursos -->
+	
+	<!-- SECCIÓN: Contacto -->
+	<section class="get-started has-padding text-center" id="contacto">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<h2>¿Listo para operar con el mejor tipo de cambio?</h2>
+					<p class="lead" style="margin: 20px 0 30px;">Contáctanos ahora para una cotización personalizada</p>
+					
+					<div class="contact-info">
+						<div class="row">
+							<div class="col-md-6">
+								<h4><i class="fa fa-whatsapp" style="color: #25d366;"></i> WhatsApp</h4>
+								<p>Nuestro canal principal de comunicación</p>
+								<a href="https://wa.me/59163009300?text=Hola%20Capital%20Flow%20SC,%20me%20interesa%20cotizar%20un%20tipo%20de%20cambio" 
+								   class="btn" 
+								   style="background: #25d366; color: white; margin-top: 10px; padding: 12px 25px;"
+								   target="_blank">
+									<i class="fab fa-whatsapp"></i> Escribir por WhatsApp
+								</a>
+							</div>
+							
+							<div class="col-md-6">
+								<h4><i class="fa fa-clock-o"></i> Horario de Atención</h4>
+								<p>Coordinamos citas según su necesidad:</p>
+								<ul style="list-style: none; padding: 0; line-height: 1.8;">
+									<li><strong>Lunes a Viernes:</strong> 9:00 - 19:00</li>
+									<li><strong>Sábados:</strong> 10:00 - 14:00</li>
+									<li><strong>Domingos:</strong> Solo citas coordinadas</li>
+								</ul>
+								<p style="margin-top: 15px; font-size: 0.95em; color: #666; line-height: 1.7;">
+									<em>Operamos en Santa Cruz de la Sierra. La transacción se coordina por WhatsApp y se acuerda un lugar seguro y céntrico para ambas partes.</em>
+								</p>
+							</div>
+						</div>
+					</div>
+					
+					<div style="margin-top: 30px; padding: 25px; background: #f8f9fa; border-radius: 10px;">
+						<h4><i class="fa fa-lock"></i> Nuestro Compromiso de Seguridad</h4>
+						<p style="max-width: 800px; margin: 15px auto; line-height: 1.8;">
+							• Todas las transacciones se acuerdan previamente vía WhatsApp<br>
+							• Verificación de identidad para operaciones mayores<br>
+							• Lugares públicos y seguros para el intercambio<br>
+							• Verificación de autenticidad de billetes en el momento<br>
+							• Absoluta confidencialidad de su información
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- FIN SECCIÓN: Contacto -->
+	
+	<!-- SECCIÓN: Footer -->
+	<footer class="has-padding footer-bg">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-4 footer-branding">
+					<h4>Capital Flow SC</h4>
+					<p>"Compra/Venta de dólares con seguridad, precio justo y transparencia en Santa Cruz."</p>
+					<p style="font-size: 0.9em; margin-top: 20px;">Servicio especializado en transacciones de divisas físicas</p>
+				</div>
+				
+				<div class="col-md-4">
+					<h5>Enlaces Rápidos</h5>
+					<ul class="footer-primary-nav" style="list-style: none; padding: 0; line-height: 1.8;">
+						<li><a href="#servicios">Nuestros Servicios</a></li>
+						<li><a href="#ventajas">Ventajas Competitivas</a></li>
+						<li><a href="#testimonios">Testimonios</a></li>
+						<li><a href="#contacto">Contacto</a></li>
+					</ul>
+				</div>
+				
+				<div class="col-md-4">
+					<h5>Información Legal</h5>
+					<ul style="list-style: none; padding: 0; font-size: 0.9em; line-height: 1.7;">
+						<li><a href="#privacy" style="color: #777;">Política de Privacidad</a></li>
+						<li><a href="#terms" style="color: #777;">Términos del Servicio</a></li>
+						<li style="margin-top: 15px; color: #999;">
+							<em>Transacciones 100% en efectivo<br>
+							Tipo de cambio sujeto a mercado<br>
+							Servicio exclusivo en Santa Cruz</em>
+						</li>
+					</ul>
+				</div>
+			</div>
+			
+			<div class="row" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee;">
+				<div class="col-md-12 text-center">
+					<p style="color: #777; font-size: 0.95em; line-height: 1.7;">
+						© 2023 Capital Flow SC. Todos los derechos reservados.<br>
+						<small style="color: #999; font-size: 0.85em;">Este es un servicio especializado de intercambio de divisas físicas. No somos una institución financiera regulada.</small>
+					</p>
+				</div>
+			</div>
+		</div>
+	</footer>
+	<!-- FIN SECCIÓN: Footer -->
+	
+	<!-- JS -->
+	<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+	<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.11.0/jquery-ui.min.js"></script>
+	<!-- jQuery local fallback -->
+	<script>
+	window.jQuery || document.write('<script src="js/min/jquery-1.11.2.min.js"><\/script>')
+	</script>
+	<!-- JS Locales -->
+	<script src="js/min/bootstrap.min.js"></script>
+	<script src="js/min/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+	<script src="js/min/retina.min.js"></script>
+	<script src="js/min/jquery.waypoints.min.js"></script>
+	<script src="js/min/flickity.pkgd.min.js"></script>
+	<script src="js/min/scripts-min.js"></script>
+	
+	<script>
+		// Script simple para scroll suave
+		$(document).ready(function(){
+			// Scroll suave para enlaces internos
+			$('a[href^="#"]').on('click', function(event) {
+				var target = $(this.getAttribute('href'));
+				if( target.length ) {
+					event.preventDefault();
+					$('html, body').stop().animate({
+						scrollTop: target.offset().top - 80
+					}, 1000);
+				}
+			});
+			
+			// Actualizar año en footer
+			$('#current-year').text(new Date().getFullYear());
+		});
+	</script>
+</body>
+</html>
